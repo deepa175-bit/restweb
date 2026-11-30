@@ -1,0 +1,101 @@
+body 
+{
+    margin: 0;
+    background-image: url("logo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: Arial;
+    color: whitesmoke;
+}
+
+
+header
+{
+    background-color:whitesmoke;
+    padding: 20px;
+    width: 40%;
+    position: fixed;
+    top:0;
+    right: 0;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+
+header a
+{
+    color:black ;
+    font-family: "Times New Roman";
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.menu 
+{
+    padding: 30px;
+}
+
+
+h1
+{
+    font-size: 70px;
+    color: lightgray;
+    margin: 0;
+    font-weight: bold;
+}
+
+
+h2
+{
+    font-size: 35px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+.quote
+{
+    text-align: center;
+    font-size: 25px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+
+.description
+{
+    text-align: center;
+    font-size: 25px;
+    margin: 30px;
+}
+
+
+.images 
+{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.images img 
+{
+    width: 50%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+footer
+{
+    background-color: #605c5a;
+    color: #f8f6f6;
+    text-align: center;
+   position: fixed;
+    width: 100%;
+    bottom: 0%;
+}
